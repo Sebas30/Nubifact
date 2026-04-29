@@ -1,0 +1,29 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Variables de entorno — NO subir datos sensibles
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Archivos subidos por usuarios
+uploads/
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.sw?
+.DS_Store
